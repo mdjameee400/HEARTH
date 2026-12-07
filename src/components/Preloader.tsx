@@ -4,17 +4,12 @@ export const HearthLogoMark: React.FC<{ className?: string }> = ({ className = '
   <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
     <rect width="64" height="64" rx="16" fill="#0D0D0D" />
     <path
-      d="M17 16 V48 M47 16 V48 M17 31 C22 25.5, 42 25.5, 47 31"
+      d="M17 16 V48 M47 16 V48 M17 32 C22 27.5, 42 27.5, 47 32"
       fill="none"
       stroke="#ECECE7"
       strokeWidth="6.5"
       strokeLinecap="round"
       strokeLinejoin="round"
-    />
-    <path
-      d="M32 36.5 C34.8 39.8, 35.4 43.8, 32 46.5 C28.6 43.8, 29.2 39.8, 32 36.5 Z"
-      fill="#ECECE7"
-      className="hearth-flame-pulse"
     />
   </svg>
 );
