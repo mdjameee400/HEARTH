@@ -270,7 +270,7 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen w-full bg-[#ECECE7] overflow-x-hidden">
+    <div className="min-h-screen w-full bg-[#ECECE7] overflow-x-clip">
       <Preloader />
       <StoreHeader
           activeCategory={activeCategory}

@@ -63,7 +63,7 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
 
   useEffect(() => {
     const onScroll = () => {
-      setIsScrolled(window.scrollY > 24);
+      setIsScrolled(window.scrollY > 36);
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -101,16 +101,27 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
         </button>
       </div>
 
-      {/* Sticky Full-Width Editorial Header */}
+      {/* Sticky Editorial Header — Floats Down as Rounded Blurry Glass Bar on Scroll */}
       <header
-        className={`sticky top-0 z-40 w-full transition-all duration-200 ${
-          isScrolled
-            ? 'bg-[#ECECE7]/95 backdrop-blur-md border-b border-[#0D0D0D]/12 shadow-[0_4px_18px_rgba(13,13,13,0.05)]'
-            : 'bg-[#ECECE7] border-b border-transparent'
+        className={`sticky top-0 z-40 w-full pointer-events-none transition-all duration-300 ease-out ${
+          isScrolled ? 'pt-3 sm:pt-3.5 px-3 sm:px-8 lg:px-14 xl:px-20' : 'pt-0 px-0'
         }`}
       >
-        {/* Full-Width Navigation Row — Centered Grid Safe Across Mobile, Tablet, Laptop, Desktop */}
-        <div className="w-full h-[70px] sm:h-[78px] lg:h-[86px] px-5 sm:px-10 lg:px-16 xl:px-20 grid grid-cols-[1fr_auto_1fr] items-center gap-3">
+        <div
+          className={`pointer-events-auto w-full transition-all duration-300 ease-out overflow-hidden ${
+            isScrolled
+              ? 'rounded-2xl sm:rounded-[20px] bg-[#ECECE7]/68 backdrop-blur-xl backdrop-saturate-150 border border-[#0D0D0D]/12 shadow-[0_12px_32px_rgba(13,13,13,0.10)]'
+              : 'rounded-none bg-[#ECECE7] border-b border-transparent'
+          }`}
+        >
+          {/* Navigation Row — Zero Vertical Jump Across Mobile, Tablet, Laptop, Desktop */}
+          <div
+            className={`w-full grid grid-cols-[1fr_auto_1fr] items-center gap-3 transition-all duration-300 ease-out ${
+              isScrolled
+                ? 'h-[58px] sm:h-[64px] lg:h-[72px] px-4 sm:px-7 lg:px-10'
+                : 'h-[70px] sm:h-[78px] lg:h-[86px] px-5 sm:px-10 lg:px-16 xl:px-20'
+            }`}
+          >
           {/* Left Navigation / Custom Cartoon Vector Hamburger */}
           <div className="flex items-center min-w-0">
             <button
@@ -207,7 +218,11 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
 
         {/* Mobile / Tablet Slide-Down Drawer Nav */}
         {mobileNavOpen && (
-          <div className="lg:hidden border-t-2 border-[#0D0D0D]/15 bg-[#ECECE7] px-4 sm:px-6 py-5 space-y-4 font-display">
+          <div
+            className={`lg:hidden border-t border-[#0D0D0D]/12 px-4 sm:px-6 py-5 space-y-4 font-display ${
+              isScrolled ? 'bg-transparent' : 'bg-[#ECECE7]'
+            }`}
+          >
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-[13px] font-semibold tracking-[0.07em]">
               {HEADER_NAV_CATEGORIES.map((cat) => (
                 <button
@@ -239,7 +254,11 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
 
         {/* Slide-Down Search Panel */}
         {searchOpen && (
-          <div className="border-t-2 border-b-2 border-[#0D0D0D] bg-[#F5F5F3] px-4 sm:px-6 lg:px-10 py-5 max-h-[75vh] overflow-y-auto">
+          <div
+            className={`border-t border-[#0D0D0D]/12 px-4 sm:px-6 lg:px-10 py-5 max-h-[75vh] overflow-y-auto ${
+              isScrolled ? 'bg-[#F5F5F3]/75' : 'border-b border-[#0D0D0D]/15 bg-[#F5F5F3]'
+            }`}
+          >
             <div className="max-w-4xl mx-auto">
               <div className="flex items-center gap-3 border-b-2 border-[#0D0D0D] pb-2.5">
                 <Search size={18} strokeWidth={2.2} className="text-[#0D0D0D]" />
@@ -305,6 +324,7 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
             </div>
           </div>
         )}
+        </div>
       </header>
     </>
   );
