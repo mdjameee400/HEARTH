@@ -73,7 +73,7 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
   return (
     <>
       {/* Full-Width Top Utility Headline Bar */}
-      <div className="w-full bg-[#0D0D0D] text-[#ECECE7] h-9 px-5 sm:px-10 lg:px-16 xl:px-20 flex items-center justify-between font-display text-[11px] tracking-[0.08em] font-semibold">
+      <div className="w-full bg-[#0D0D0D] text-[#ECECE7] h-9 px-3.5 sm:px-10 lg:px-16 xl:px-20 flex items-center justify-between gap-3 font-display text-[10px] sm:text-[11px] tracking-[0.08em] font-semibold">
         <span className="truncate">FREE DELIVERY ON ORDERS ABOVE $250</span>
         <div className="hidden sm:flex items-center gap-3 md:gap-4 shrink-0 whitespace-nowrap">
           <button
@@ -114,28 +114,28 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
               : 'rounded-none bg-[#ECECE7] border-b border-transparent'
           }`}
         >
-          {/* Navigation Row — Zero Vertical Jump Across Mobile, Tablet, Laptop, Desktop */}
+          {/* Navigation Row — Collision-Free Across 320px Mobile, Tablet, Laptop, Desktop */}
           <div
-            className={`w-full grid grid-cols-[1fr_auto_1fr] items-center gap-3 transition-all duration-300 ease-out ${
+            className={`w-full grid grid-cols-[auto_1fr_auto] sm:grid-cols-[1fr_auto_1fr] items-center gap-2 sm:gap-3 transition-all duration-300 ease-out ${
               isScrolled
-                ? 'h-[58px] sm:h-[64px] lg:h-[72px] px-4 sm:px-7 lg:px-10'
-                : 'h-[70px] sm:h-[78px] lg:h-[86px] px-5 sm:px-10 lg:px-16 xl:px-20'
+                ? 'h-[58px] sm:h-[64px] lg:h-[72px] px-3 sm:px-7 lg:px-10'
+                : 'h-[70px] sm:h-[78px] lg:h-[86px] px-3.5 sm:px-10 lg:px-16 xl:px-20'
             }`}
           >
           {/* Left Navigation / Custom Cartoon Vector Hamburger */}
-          <div className="flex items-center min-w-0">
+          <div className="flex items-center">
             <button
               type="button"
               onClick={onToggleMobileNav}
               aria-label={mobileNavOpen ? 'Close navigation menu' : 'Open navigation menu'}
-              className="lg:hidden w-10 h-10 bg-white/80 hover:bg-white border border-[#0D0D0D]/25 rounded-lg flex items-center justify-center transition-colors shrink-0"
+              className="lg:hidden w-9 h-9 sm:w-10 sm:h-10 bg-white/80 hover:bg-white border border-[#0D0D0D]/25 rounded-lg flex items-center justify-center transition-colors shrink-0"
             >
               <VectorHamburgerIcon open={mobileNavOpen} />
             </button>
 
             <nav
               aria-label="Primary categories"
-              className="hidden lg:flex items-center gap-5 xl:gap-8 font-display text-[12px] xl:text-[13px] font-semibold tracking-[0.07em] text-[#0D0D0D] whitespace-nowrap"
+              className="hidden lg:flex items-center gap-3.5 xl:gap-7 font-display text-[11.5px] xl:text-[13px] font-semibold tracking-[0.07em] text-[#0D0D0D] whitespace-nowrap"
             >
               {HEADER_NAV_CATEGORIES.map((cat) => {
                 const isActive = activeCategory === cat;
@@ -159,18 +159,18 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
           <button
             type="button"
             onClick={onResetHome}
-            className="font-display vector-title-shadow text-[26px] sm:text-[34px] lg:text-[40px] font-bold tracking-[0.04em] text-[#0D0D0D] leading-none hover:opacity-80 transition-opacity whitespace-nowrap justify-self-center"
+            className="font-display vector-title-shadow text-[22px] sm:text-[34px] lg:text-[40px] font-bold tracking-[0.04em] text-[#0D0D0D] leading-none hover:opacity-80 transition-opacity whitespace-nowrap justify-self-center px-1"
           >
             HEARTH
           </button>
 
-          {/* Right Actions — Clean Vector Icons + Always-Single-Line CART (0) */}
-          <div className="flex items-center justify-end gap-1.5 sm:gap-3 xl:gap-5 font-display text-[12px] font-semibold tracking-[0.06em] text-[#0D0D0D] min-w-0 whitespace-nowrap">
+          {/* Right Actions — Collision-Free Icons + Always-Single-Line CART (0) */}
+          <div className="flex items-center justify-end gap-1 sm:gap-3 xl:gap-5 font-display text-[12px] font-semibold tracking-[0.06em] text-[#0D0D0D] whitespace-nowrap shrink-0">
             <button
               type="button"
               onClick={onToggleSearch}
               aria-label="Search catalog"
-              className="flex items-center gap-1.5 p-2 xl:px-2.5 xl:py-1.5 rounded-md hover:bg-white/75 transition-colors shrink-0"
+              className="flex items-center gap-1.5 p-1.5 sm:p-2 xl:px-2.5 xl:py-1.5 rounded-md hover:bg-white/75 transition-colors shrink-0"
             >
               <Search size={18} strokeWidth={2.2} aria-hidden="true" />
               <span className="hidden xl:inline">SEARCH</span>
@@ -190,7 +190,7 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
               type="button"
               onClick={onOpenWishlist}
               aria-label={`Wishlist (${wishlistCount})`}
-              className="flex items-center gap-1.5 p-2 xl:px-2.5 xl:py-1.5 rounded-md hover:bg-white/75 transition-colors relative shrink-0"
+              className="flex items-center gap-1.5 p-1.5 sm:p-2 xl:px-2.5 xl:py-1.5 rounded-md hover:bg-white/75 transition-colors relative shrink-0"
             >
               <Heart
                 size={18}
@@ -207,11 +207,11 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
               type="button"
               onClick={onOpenCart}
               aria-label={`Shopping bag (${cartCount})`}
-              className="flex items-center gap-1.5 px-3 py-1.5 rounded-md bg-white/85 hover:bg-white border border-[#0D0D0D]/20 hover:border-[#0D0D0D] transition-colors tabular-nums shrink-0 whitespace-nowrap"
+              className="flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 rounded-md bg-white/85 hover:bg-white border border-[#0D0D0D]/20 hover:border-[#0D0D0D] transition-colors tabular-nums shrink-0 whitespace-nowrap"
             >
               <ShoppingBag size={16} strokeWidth={2.2} aria-hidden="true" />
               <span className="hidden sm:inline">CART ({cartCount})</span>
-              <span className="sm:hidden">({cartCount})</span>
+              <span className="sm:hidden text-[11px]">({cartCount})</span>
             </button>
           </div>
         </div>
