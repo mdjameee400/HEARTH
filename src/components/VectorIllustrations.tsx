@@ -16,72 +16,73 @@ export const HeroVectorModel: React.FC<{ className?: string }> = ({ className = 
       className={`h-full w-auto select-none ${className}`}
       aria-label="Cartoon vector winter model striding in structured overcoat, wide-leg trousers, and knit beanie"
     >
-      {/* Soft grounded studio shadow ellipse */}
-      <ellipse cx="220" cy="593" rx="140" ry="11" fill="#0D0D0D" opacity="0.13" />
+      {/* Soft grounded studio shadow ellipse spanning push-off toe to front foot */}
+      <ellipse cx="222" cy="591" rx="124" ry="10" fill="#0D0D0D" opacity="0.13" />
 
-      {/* Back Striding Trouser Leg + Natural Tilted Court Sneaker */}
+      {/* Back Striding Trouser Leg + Natural Heel-Lift Push-Off Sneaker (Facing Right) */}
       <g>
         <path
-          d="M184 364 C166 420, 146 472, 124 518 L168 534 C188 486, 206 432, 224 374 Z"
+          d="M180 364 C156 418, 132 472, 108 522 L152 536 C176 484, 198 430, 218 372 Z"
           fill="#161614"
           stroke="#0D0D0D"
           strokeWidth="3.5"
           strokeLinejoin="round"
         />
-        <path d="M168 424 L142 496" stroke="#ECECE7" strokeWidth="1.8" strokeLinecap="round" opacity="0.22" />
-        {/* Back Sneaker — Sleek low-top tilted naturally off heel */}
+        <path d="M162 422 L130 502" stroke="#ECECE7" strokeWidth="1.8" strokeLinecap="round" opacity="0.22" />
+
+        {/* Back Sneaker — Heel lifted behind, angled forward-down onto push-off toe */}
         <path
-          d="M126 516 C112 528, 102 544, 100 558 C100 568, 114 574, 130 568 C142 563, 152 548, 160 530 C150 524, 138 518, 126 516 Z"
+          d="M110 521 L148 534 C158 548, 166 562, 168 574 C169 581, 162 585, 152 582 C136 575, 118 558, 104 540 C102 534, 104 526, 110 521 Z"
           fill="#B6B6AF"
           stroke="#0D0D0D"
           strokeWidth="3.2"
           strokeLinejoin="round"
         />
-        {/* Clean curved sole matching shoe tilt */}
+        {/* Clean White Outsole along underside from lifted heel down to grounded forefoot/toe */}
         <path
-          d="M98 558 C98 574, 116 582, 136 572 C146 566, 156 552, 164 536 L157 531 C149 547, 140 559, 130 564 C115 571, 104 567, 103 557 Z"
+          d="M102 538 C116 558, 134 574, 152 582 C160 585, 168 584, 169 576 L172 581 C171 589, 161 592, 149 588 C128 579, 109 560, 97 542 Z"
           fill="#F5F5F3"
           stroke="#0D0D0D"
           strokeWidth="3"
           strokeLinejoin="round"
         />
-        {/* Crisp ankle collar & subtle laces */}
-        <path d="M122 524 L148 534" stroke="#0D0D0D" strokeWidth="2.2" strokeLinecap="round" />
-        <path d="M116 538 L124 542 M112 546 L120 550" stroke="#0D0D0D" strokeWidth="2" strokeLinecap="round" />
+        {/* Sneaker collar, side panel & forward lace ticks */}
+        <path d="M120 538 C130 550, 140 560, 154 568" stroke="#0D0D0D" strokeWidth="2" strokeLinecap="round" fill="none" />
+        <path d="M148 542 L154 540 M153 551 L159 549" stroke="#0D0D0D" strokeWidth="2.1" strokeLinecap="round" />
       </g>
 
-      {/* Front Striding Trouser Leg + Natural Grounded Court Sneaker */}
+      {/* Front Striding Trouser Leg + Grounded Court Sneaker (Facing Right) */}
       <g>
         <path
-          d="M216 356 C234 422, 248 492, 256 556 L206 556 C198 494, 184 428, 174 366 Z"
+          d="M220 356 C240 422, 256 492, 266 556 L216 556 C206 494, 190 428, 178 366 Z"
           fill="#0F0F0D"
           stroke="#0D0D0D"
           strokeWidth="3.5"
           strokeLinejoin="round"
         />
-        <path d="M216 408 L234 534" stroke="#ECECE7" strokeWidth="1.9" strokeLinecap="round" opacity="0.26" />
-        {/* Trouser hem cuff resting naturally on sneaker tongue */}
-        <path d="M204 552 C222 556, 240 556, 258 552" stroke="#0D0D0D" strokeWidth="3.2" strokeLinecap="round" />
+        <path d="M222 408 L242 534" stroke="#ECECE7" strokeWidth="1.9" strokeLinecap="round" opacity="0.26" />
+        {/* Trouser cuff */}
+        <path d="M214 552 C232 556, 250 556, 268 552" stroke="#0D0D0D" strokeWidth="3.2" strokeLinecap="round" />
 
-        {/* Front Sneaker — Sleek low-top leather court silhouette */}
+        {/* Front Sneaker — Flat grounded low-top leather court silhouette */}
         <path
-          d="M206 553 L248 552 C258 560, 278 564, 294 566 C306 568, 310 574, 308 580 L204 580 C202 570, 203 560, 206 553 Z"
+          d="M216 553 L258 552 C268 560, 288 564, 304 566 C316 568, 320 574, 318 580 L214 580 C212 570, 213 560, 216 553 Z"
           fill="#C2C2BB"
           stroke="#0D0D0D"
           strokeWidth="3.2"
           strokeLinejoin="round"
         />
-        {/* Clean flat cushioned outsole */}
+        {/* Flat Cushioned Outsole */}
         <path
-          d="M202 579 L309 579 C311 584, 307 588, 300 588 L206 588 C201 588, 200 583, 202 579 Z"
+          d="M212 579 L319 579 C321 584, 317 588, 310 588 L216 588 C211 588, 210 583, 212 579 Z"
           fill="#F5F5F3"
           stroke="#0D0D0D"
           strokeWidth="3"
           strokeLinejoin="round"
         />
-        {/* Heel tab, quarter panel seam & lace ticks */}
-        <path d="M216 556 C222 566, 232 572, 248 572 L274 572" stroke="#0D0D0D" strokeWidth="2" strokeLinecap="round" fill="none" />
-        <path d="M256 557 L262 563 M266 560 L272 565" stroke="#0D0D0D" strokeWidth="2.1" strokeLinecap="round" />
+        {/* Quarter panel seam & lace ticks */}
+        <path d="M226 556 C232 566, 242 572, 258 572 L284 572" stroke="#0D0D0D" strokeWidth="2" strokeLinecap="round" fill="none" />
+        <path d="M266 557 L272 563 M276 560 L282 565" stroke="#0D0D0D" strokeWidth="2.1" strokeLinecap="round" />
       </g>
 
       {/* Flowing Brushed Wool Overcoat — Smooth Organic Tailoring */}
