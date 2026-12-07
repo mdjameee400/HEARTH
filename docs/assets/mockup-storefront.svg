@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="Animated UI mockup of Hearth & Hollow Winter full-width storefront">
+  <style>
+    .stride {
+      animation: strideFloat 3.6s ease-in-out infinite;
+    }
+    .leg-swing {
+      animation: legSwing 3.6s ease-in-out infinite;
+      transform-origin: 600px 380px;
+    }
+    .cta-glow {
+      animation: ctaPulse 2.8s ease-in-out infinite;
+    }
+    .cart-bump {
+      animation: cartBump 4s ease-in-out infinite;
+      transform-origin: 1120px 80px;
+    }
+    .dept-card-1 { animation: cardLift 6s ease-in-out infinite 0s; }
+    .dept-card-2 { animation: cardLift 6s ease-in-out infinite 2s; }
+    .dept-card-3 { animation: cardLift 6s ease-in-out infinite 4s; }
+    @keyframes strideFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes legSwing {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-1.5deg); }
+    }
+    @keyframes ctaPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.84; }
+    }
+    @keyframes cartBump {
+      0%, 70%, 100% { transform: scale(1); }
+      78% { transform: scale(1.06); }
+      86% { transform: scale(1); }
+    }
+    @keyframes cardLift {
+      0%, 28%, 100% { transform: translateY(0px); }
+      14% { transform: translateY(-4px); }
+    }
+  </style>
+
+  <!-- Browser Window Frame -->
+  <rect width="1200" height="680" rx="18" fill="#E2E1DC" stroke="#0D0D0D" stroke-width="2.5"/>
+  <!-- Browser Title Bar -->
+  <path d="M0 18 C0 8 8 0 18 0 H1182 C1192 0 1200 8 1200 18 V36 H0 Z" fill="#F5F5F3"/>
+  <line x1="0" y1="36" x2="1200" y2="36" stroke="#0D0D0D" stroke-opacity="0.12" stroke-width="1.5"/>
+  <circle cx="24" cy="18" r="5" fill="#D4D4CF"/>
+  <circle cx="42" cy="18" r="5" fill="#D4D4CF"/>
+  <circle cx="60" cy="18" r="5" fill="#D4D4CF"/>
+  <rect x="440" y="9" width="320" height="18" rx="6" fill="#ECECE7"/>
+  <text x="600" y="21.5" text-anchor="middle" font-family="Nunito, system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#666664">hearth-hollow-winter.vercel.app</text>
+
+  <!-- Clip Full-Bleed Storefront Inside Browser -->
+  <g transform="translate(0, 36)">
+    <!-- Full-Bleed Black Top Headline Strip -->
+    <rect x="0" y="0" width="1200" height="28" fill="#0D0D0D"/>
+    <text x="48" y="18" font-family="Fredoka, system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="1.4" fill="#ECECE7">FREE DELIVERY ON ORDERS ABOVE $250</text>
+    <text x="1152" y="18" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2" fill="#ECECE7">DOWNLOAD APP   |   TRACK ORDER   |   HELP</text>
+
+    <!-- Full-Bleed Sticky Navbar -->
+    <rect x="0" y="28" width="1200" height="62" fill="#ECECE7"/>
+    <text x="48" y="64" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#0D0D0D">OUTERWEAR     KNITWEAR     BOTTOMS     ACCESSORIES</text>
+    <text x="600" y="70" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="30" font-weight="700" letter-spacing="1.5" fill="#0D0D0D">HEARTH</text>
+    <text x="995" y="64" text-anchor="end" font-family="Nunito, system-ui, sans-serif" font-size="10.5" font-weight="800" letter-spacing="1" fill="#0D0D0D">SEARCH     LOGIN     WISHLIST</text>
+    <g class="cart-bump">
+      <rect x="1084" y="46" width="68" height="26" rx="5" fill="#FFFFFF" stroke="#0D0D0D" stroke-opacity="0.25" stroke-width="1.5"/>
+      <text x="1118" y="63" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#0D0D0D">CART (1)</text>
+    </g>
+
+    <!-- Full-Bleed Hero Section -->
+    <rect x="0" y="90" width="1200" height="410" fill="#ECECE7"/>
+    <ellipse cx="600" cy="295" rx="460" ry="200" fill="#F4F4F0" opacity="0.7"/>
+
+    <!-- Top-Left Hero Kicker -->
+    <text x="48" y="128" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#0D0D0D">WINTER</text>
+    <text x="48" y="145" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#0D0D0D">THAT HOLDS</text>
+    <text x="48" y="162" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#0D0D0D">YOU.</text>
+    <rect x="48" y="170" width="32" height="2.5" fill="#0D0D0D"/>
+
+    <!-- Monumental HEARTH Backdrop Wordmark -->
+    <text x="605" y="348" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="225" font-weight="700" letter-spacing="-6" fill="#0D0D0D" opacity="0.09">HEARTH</text>
+    <text x="600" y="343" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="225" font-weight="700" letter-spacing="-6" fill="#0D0D0D">HEARTH</text>
+
+    <!-- Ground Shadow -->
+    <ellipse cx="600" cy="462" rx="76" ry="9" fill="#0D0D0D" opacity="0.13"/>
+
+    <!-- Centered Monochrome Cartoon Vector Striding Hero Model -->
+    <g class="stride">
+      <!-- Legs & Sneakers -->
+      <g class="leg-swing">
+        <!-- Back Leg -->
+        <path d="M582 355 L548 424 L575 430 L604 358 Z" fill="#171716" stroke="#0D0D0D" stroke-width="2.5" stroke-linejoin="round"/>
+        <!-- Back Sneaker pushing forward on toe -->
+        <path d="M542 426 L568 416 C576 426, 578 444, 570 456 C560 462, 540 454, 536 440 Z" fill="#9E9E99" stroke="#0D0D0D" stroke-width="2.5"/>
+        <path d="M540 444 C548 456, 564 460, 574 453" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <!-- Front Leg -->
+      <path d="M598 355 L615 442 L644 440 L628 355 Z" fill="#111110" stroke="#0D0D0D" stroke-width="2.5" stroke-linejoin="round"/>
+      <!-- Front Sneaker flat -->
+      <path d="M612 440 L656 440 C668 440, 672 448, 670 455 L612 455 Z" fill="#B5B5B0" stroke="#0D0D0D" stroke-width="2.5"/>
+      <rect x="612" y="454" width="58" height="7" rx="3" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2.2"/>
+
+      <!-- Tailored Wool Coat -->
+      <path d="M578 164 L622 162 L636 270 L624 388 L540 374 L568 232 Z" fill="#3C3C39" stroke="#0D0D0D" stroke-width="3" stroke-linejoin="round"/>
+      <!-- Coat Sleeve -->
+      <path d="M588 186 C578 214, 586 254, 594 274 L612 270 C612 246, 610 212, 606 186 Z" fill="#4E4E49" stroke="#0D0D0D" stroke-width="2.5"/>
+      <!-- Buttons -->
+      <circle cx="628" cy="216" r="3" fill="#ECECE7" stroke="#0D0D0D" stroke-width="1.5"/>
+      <circle cx="630" cy="234" r="3" fill="#ECECE7" stroke="#0D0D0D" stroke-width="1.5"/>
+      <!-- Head & Cap -->
+      <circle cx="603" cy="138" r="17" fill="#FFFFFF" stroke="#0D0D0D" stroke-width="2.8"/>
+      <circle cx="611" cy="136" r="2" fill="#0D0D0D"/>
+      <path d="M584 134 C584 114, 622 112, 624 134 L634 137 L584 136 Z" fill="#1F1F1D" stroke="#0D0D0D" stroke-width="2.5"/>
+    </g>
+
+    <!-- Bottom-Left CTAs -->
+    <g class="cta-glow">
+      <rect x="48" y="424" width="126" height="38" fill="#0D0D0D"/>
+      <text x="111" y="447" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#ECECE7">SHOP NOW</text>
+    </g>
+    <text x="196" y="447" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2" fill="#0D0D0D">EXPLORE NEW IN</text>
+    <line x1="196" y1="452" x2="298" y2="452" stroke="#0D0D0D" stroke-width="2"/>
+
+    <!-- Bottom-Right Seasonal Kicker -->
+    <text x="1152" y="422" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#0D0D0D">NEW</text>
+    <text x="1152" y="438" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#0D0D0D">COLLECTION</text>
+    <text x="1152" y="454" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2" fill="#0D0D0D">2026</text>
+
+    <!-- Full-Bleed Dark 3-Column Department Strip -->
+    <path d="M0 500 H1200 V626 C1200 636 1192 644 1182 644 H18 C8 644 0 636 0 626 Z" fill="#0D0D0D"/>
+
+    <!-- Dept 1 -->
+    <g class="dept-card-1">
+      <rect x="48" y="522" width="76" height="100" fill="#E8E7E2"/>
+      <path d="M72 544 L100 544 L108 602 L64 602 Z" fill="#3B3B37" stroke="#0D0D0D" stroke-width="2"/>
+      <text x="144" y="550" font-family="Fredoka, system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="1" fill="#ECECE7">OUTERWEAR</text>
+      <text x="144" y="570" font-family="Nunito, system-ui, sans-serif" font-size="11" fill="#B8B8B3">Tailored winter coats &amp; wool</text>
+      <text x="144" y="600" font-family="Fredoka, system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#ECECE7">SHOP OUTERWEAR →</text>
+    </g>
+
+    <!-- Dept 2 -->
+    <g class="dept-card-2">
+      <rect x="430" y="522" width="76" height="100" fill="#E8E7E2"/>
+      <rect x="448" y="544" width="40" height="54" rx="6" fill="#C9C9C7" stroke="#0D0D0D" stroke-width="2"/>
+      <text x="526" y="550" font-family="Fredoka, system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="1" fill="#ECECE7">KNITWEAR</text>
+      <text x="526" y="570" font-family="Nunito, system-ui, sans-serif" font-size="11" fill="#B8B8B3">Heavyweight merino &amp; fleece</text>
+      <text x="526" y="600" font-family="Fredoka, system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#ECECE7">SHOP KNITWEAR →</text>
+    </g>
+
+    <!-- Dept 3 -->
+    <g class="dept-card-3">
+      <rect x="812" y="522" width="76" height="100" fill="#E8E7E2"/>
+      <path d="M832 548 H868 V594 H832 Z" fill="#8C8C88" stroke="#0D0D0D" stroke-width="2"/>
+      <text x="908" y="550" font-family="Fredoka, system-ui, sans-serif" font-size="15" font-weight="600" letter-spacing="1" fill="#ECECE7">ACCESSORIES</text>
+      <text x="908" y="570" font-family="Nunito, system-ui, sans-serif" font-size="11" fill="#B8B8B3">Warm scarves &amp; pom beanies</text>
+      <text x="908" y="600" font-family="Fredoka, system-ui, sans-serif" font-size="10.5" font-weight="600" fill="#ECECE7">SHOP ACCESSORIES →</text>
+    </g>
+  </g>
+</svg>

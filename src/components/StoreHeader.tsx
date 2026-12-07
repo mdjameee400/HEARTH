@@ -72,6 +72,43 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
 
   return (
     <>
+      {/* Full-Width Top Utility Headline Bar */}
+      <div className="w-full bg-[#0D0D0D] text-[#ECECE7] h-9 px-5 sm:px-10 lg:px-16 xl:px-20 flex items-center justify-between font-display text-[11px] tracking-[0.08em] font-semibold">
+        <span className="truncate">FREE DELIVERY ON ORDERS ABOVE $250</span>
+        <div className="hidden sm:flex items-center gap-3 md:gap-4 shrink-0 whitespace-nowrap">
+          <button
+            type="button"
+            onClick={() => onOpenUtility('app')}
+            className="hover:opacity-70 transition-opacity"
+          >
+            DOWNLOAD APP
+          </button>
+          <span className="text-white/30" aria-hidden="true">|</span>
+          <button
+            type="button"
+            onClick={() => onOpenUtility('track')}
+            className="hover:opacity-70 transition-opacity"
+          >
+            TRACK ORDER
+          </button>
+          <span className="text-white/30" aria-hidden="true">|</span>
+          <button
+            type="button"
+            onClick={() => onOpenUtility('help')}
+            className="hover:opacity-70 transition-opacity"
+          >
+            HELP
+          </button>
+        </div>
+        <button
+          type="button"
+          onClick={() => onOpenUtility('track')}
+          className="sm:hidden text-[10px] underline underline-offset-4 shrink-0 whitespace-nowrap"
+        >
+          TRACK ORDER
+        </button>
+      </div>
+
       {/* Sticky Full-Width Editorial Header */}
       <header
         className={`sticky top-0 z-40 w-full transition-all duration-200 ${

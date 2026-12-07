@@ -11,7 +11,7 @@
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-v4-06b6d4?logo=tailwindcss&logoColor=white)
 ![Backend](https://img.shields.io/badge/backend-none%20(localStorage)-lightgrey)
 
-[Features](#features) · [Winter catalog](#winter-catalog) · [Quick start](#quick-start) · [Architecture](#architecture-at-a-glance) · [Rules](#rules-the-code-enforces) · [Tech stack](#tech-stack) · [Project structure](#project-structure)
+[UI mockups](#ui-mockups--interactive-flow) · [Features](#features) · [Winter catalog](#winter-catalog) · [Quick start](#quick-start) · [Architecture](#architecture-at-a-glance) · [Rules](#rules-the-code-enforces) · [Tech stack](#tech-stack) · [Project structure](#project-structure)
 
 </div>
 
@@ -23,10 +23,24 @@
 
 | Surface | What you will see |
 | --- | --- |
-| **Sticky editorial navbar** | Scroll-sticky navigation (`OUTERWEAR`, `KNITWEAR`, `BOTTOMS`, `ACCESSORIES`), custom cartoon-vector mobile/tablet hamburger drawer, slide-down live catalog search, member profile login, wishlist drawer, and `CART (N)` badge. |
+| **Full-bleed top bar &amp; sticky navbar** | Edge-to-edge `$250` free shipment &amp; order-tracking headline bar above a scroll-sticky navigation bar (`OUTERWEAR`, `KNITWEAR`, `BOTTOMS`, `ACCESSORIES`), custom cartoon-vector mobile/tablet hamburger drawer, live slide-down search, login, wishlist, and `CART (N)` badge. |
 | **Monochrome hero canvas** | Monumental `HEARTH` vector lettering layered cleanly behind a full-body striding cartoon-vector model in a brushed wool overcoat, framed by `WINTER THAT HOLDS YOU.` and `NEW COLLECTION 2026`. |
 | **Department strip &amp; Warm Vibes** | High-contrast `#0D0D0D` 3-column winter department showcase and `#C9C9C7` **WARM VIBES** banner with bespoke cartoon-vector character art. |
-| **Catalog, Quick-View &amp; Bag** | Interactive 4-column `BEST OF HEARTH` showcase expanding to all 8 winter pieces, product quick-view with size selection, wishlist hearts, `$250` free-delivery progress meter, and simulated checkout with instant order confirmation. |
+| **Catalog, Quick-View &amp; Bag** | Clean edge-to-edge 4-column `BEST OF HEARTH` showcase expanding to all 8 winter pieces, product quick-view with size selection, wishlist hearts, `$250` free-delivery progress meter, and simulated checkout with instant order confirmation. |
+
+---
+
+## UI mockups &amp; interactive flow
+
+> Animated monochrome vector mockups below render directly from `docs/assets/` using lightweight CSS/SVG keyframes—zero external GIFs or video embeds required.
+
+### Full-Screen Storefront &amp; Sticky Navigation
+
+<img src="docs/assets/mockup-storefront.svg" alt="Animated Hearth & Hollow Winter full-screen storefront mockup showing the top free delivery bar, sticky navbar, hero model, and dark department strip" width="100%" />
+
+### Interactive Quick-View, Express Bag &amp; Order Tracking
+
+<img src="docs/assets/mockup-interactive-flow.svg" alt="Animated three-panel UI mockup showing catalog quick-view sizing, $250 free delivery cart meter, live order tracking, and rounded footer" width="100%" />
 
 ---
 
@@ -150,7 +164,9 @@ flowchart LR
 ├── vite.config.ts                    Vite + Tailwind v4 configuration
 ├── docs/
 │   └── assets/
-│       └── hero.svg                  Monochrome vector banner for repository README
+│       ├── hero.svg                        Animated monochrome vector banner for repository README
+│       ├── mockup-storefront.svg           Animated full-screen browser storefront & hero UI mockup
+│       └── mockup-interactive-flow.svg     Animated 3-panel quick-view, bag meter & footer UI mockup
 └── src/
     ├── index.css                     Tailwind v4 import, @theme font tokens & vector shadow helpers
     ├── main.tsx                      React root mount

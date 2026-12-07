@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Animated UI mockup of Quick View, Shopping Bag shipping meter, and Editorial Footer">
+  <style>
+    .meter-fill {
+      animation: meterFill 4.5s ease-in-out infinite;
+    }
+    .heart-pop {
+      animation: heartPop 3.2s ease-in-out infinite;
+      transform-origin: 318px 92px;
+    }
+    .size-m {
+      animation: sizeActive 4.5s steps(1) infinite;
+    }
+    .status-dot {
+      animation: dotPulse 2s ease-in-out infinite;
+    }
+    @keyframes meterFill {
+      0%, 15% { width: 140px; }
+      50%, 85% { width: 312px; }
+      100% { width: 140px; }
+    }
+    @keyframes heartPop {
+      0%, 40%, 100% { transform: scale(1); }
+      50% { transform: scale(1.22); }
+      60% { transform: scale(1); }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <!-- Canvas -->
+  <rect width="1200" height="470" rx="20" fill="#F5F5F3" stroke="#0D0D0D" stroke-opacity="0.12" stroke-width="2"/>
+
+  <!-- PANEL 1: PRODUCT CARD & QUICK-VIEW -->
+  <g transform="translate(28, 28)">
+    <rect width="364" height="414" rx="14" fill="#FFFFFF" stroke="#0D0D0D" stroke-opacity="0.14" stroke-width="1.5"/>
+    <text x="22" y="34" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#666664">01 · CATALOG &amp; QUICK-VIEW</text>
+
+    <!-- Product Studio Tile -->
+    <rect x="22" y="50" width="320" height="218" fill="#E8E7E2"/>
+    <!-- Coat Illustration -->
+    <path d="M148 76 C164 68, 178 64, 182 64 C186 64, 200 68, 216 76 L236 168 L216 174 L210 134 L216 244 L148 244 L154 134 L148 174 L128 168 Z" fill="#3B3B37" stroke="#0D0D0D" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M168 64 L182 96 L162 112 L150 84 Z" fill="#52524D" stroke="#0D0D0D" stroke-width="2.2"/>
+    <path d="M196 64 L182 96 L202 112 L214 84 Z" fill="#52524D" stroke="#0D0D0D" stroke-width="2.2"/>
+
+    <!-- Wishlist Heart Button -->
+    <g class="heart-pop">
+      <circle cx="318" cy="76" r="16" fill="#FFFFFF"/>
+      <path d="M318 82.5 L312 76.8 C310.2 75, 310.4 72.1, 312.4 70.7 C314.1 69.5, 316.4 70.1, 318 71.9 C319.6 70.1, 321.9 69.5, 323.6 70.7 C325.6 72.1, 325.8 75, 324 76.8 Z" fill="#0D0D0D"/>
+    </g>
+
+    <!-- Product Info -->
+    <text x="22" y="294" font-family="Fredoka, system-ui, sans-serif" font-size="16" font-weight="600" fill="#0D0D0D">Alpine Wool Coat</text>
+    <text x="342" y="294" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="16" font-weight="700" fill="#0D0D0D">$289</text>
+    <text x="22" y="313" font-family="Nunito, system-ui, sans-serif" font-size="12" font-weight="600" fill="#666664">Brushed wool · OUTERWEAR</text>
+
+    <!-- Size Pills -->
+    <rect x="22" y="328" width="44" height="28" fill="#ECECE7"/>
+    <text x="44" y="346" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" fill="#0D0D0D">S</text>
+    <rect x="74" y="328" width="44" height="28" fill="#0D0D0D"/>
+    <text x="96" y="346" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" fill="#ECECE7">M</text>
+    <rect x="126" y="328" width="44" height="28" fill="#ECECE7"/>
+    <text x="148" y="346" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" fill="#0D0D0D">L</text>
+    <rect x="178" y="328" width="44" height="28" fill="#ECECE7"/>
+    <text x="200" y="346" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" fill="#0D0D0D">XL</text>
+
+    <rect x="22" y="366" width="320" height="34" fill="#0D0D0D"/>
+    <text x="182" y="387" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#ECECE7">ADD TO CART</text>
+  </g>
+
+  <!-- PANEL 2: SLIDE-OVER BAG & FREE DELIVERY METER -->
+  <g transform="translate(418, 28)">
+    <rect width="364" height="414" rx="14" fill="#FFFFFF" stroke="#0D0D0D" stroke-opacity="0.14" stroke-width="1.5"/>
+    <text x="22" y="34" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#666664">02 · EXPRESS BAG &amp; $250 METER</text>
+
+    <!-- Shipping Progress Bar -->
+    <rect x="22" y="52" width="320" height="54" rx="8" fill="#F5F5F3"/>
+    <text x="34" y="73" font-family="Nunito, system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#0D0D0D">Complimentary delivery unlocked above $250</text>
+    <rect x="34" y="84" width="296" height="8" rx="4" fill="#E2E1DC"/>
+    <rect x="34" y="84" width="296" height="8" rx="4" fill="#0D0D0D" class="meter-fill"/>
+
+    <!-- Cart Line Items -->
+    <rect x="22" y="122" width="320" height="74" rx="8" fill="#ECECE7"/>
+    <rect x="34" y="132" width="42" height="54" fill="#E2E1DC"/>
+    <path d="M47 142 H63 L66 178 H44 Z" fill="#3B3B37" stroke="#0D0D0D" stroke-width="1.6"/>
+    <text x="90" y="152" font-family="Fredoka, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0D0D0D">Alpine Wool Coat</text>
+    <text x="90" y="170" font-family="Nunito, system-ui, sans-serif" font-size="11" font-weight="700" fill="#666664">Size M  ·  Qty 1</text>
+    <text x="326" y="152" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0D0D0D">$289</text>
+
+    <rect x="22" y="208" width="320" height="74" rx="8" fill="#ECECE7"/>
+    <rect x="34" y="218" width="42" height="54" fill="#E2E1DC"/>
+    <rect x="44" y="228" width="22" height="32" rx="4" fill="#C9C9C7" stroke="#0D0D0D" stroke-width="1.6"/>
+    <text x="90" y="238" font-family="Fredoka, system-ui, sans-serif" font-size="13" font-weight="600" fill="#0D0D0D">Hollow Cable Knit</text>
+    <text x="90" y="256" font-family="Nunito, system-ui, sans-serif" font-size="11" font-weight="700" fill="#666664">Size L  ·  Qty 1</text>
+    <text x="326" y="238" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#0D0D0D">$128</text>
+
+    <!-- Totals -->
+    <line x1="22" y1="302" x2="342" y2="302" stroke="#0D0D0D" stroke-opacity="0.12" stroke-width="1.5"/>
+    <text x="22" y="324" font-family="Nunito, system-ui, sans-serif" font-size="12" font-weight="700" fill="#666664">Express Shipping</text>
+    <text x="342" y="324" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="12" font-weight="600" fill="#0D0D0D">FREE</text>
+    <text x="22" y="348" font-family="Fredoka, system-ui, sans-serif" font-size="15" font-weight="700" fill="#0D0D0D">Total</text>
+    <text x="342" y="348" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="16" font-weight="700" fill="#0D0D0D">$417</text>
+
+    <rect x="22" y="366" width="320" height="34" fill="#0D0D0D"/>
+    <text x="182" y="387" text-anchor="middle" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#ECECE7">PLACE ORDER</text>
+  </g>
+
+  <!-- PANEL 3: ORDER TRACKING & ROUNDED FOOTER -->
+  <g transform="translate(808, 28)">
+    <rect width="364" height="414" rx="14" fill="#FFFFFF" stroke="#0D0D0D" stroke-opacity="0.14" stroke-width="1.5"/>
+    <text x="22" y="34" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#666664">03 · TRACKING &amp; FOOTER</text>
+
+    <!-- Order Status Box -->
+    <rect x="22" y="52" width="320" height="122" rx="10" fill="#ECECE7"/>
+    <circle cx="38" cy="74" r="5" fill="#E5482E" class="status-dot"/>
+    <text x="50" y="78" font-family="Fredoka, system-ui, sans-serif" font-size="13" font-weight="700" fill="#0D0D0D">ORDER #HH-2026-841</text>
+    <text x="38" y="102" font-family="Nunito, system-ui, sans-serif" font-size="12" font-weight="700" fill="#0D0D0D">In Transit — Cold-Weather Express</text>
+    <text x="38" y="122" font-family="Nunito, system-ui, sans-serif" font-size="11.5" fill="#666664">Estimated Arrival: Tomorrow by 6:00 PM</text>
+    <text x="38" y="150" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" fill="#0D0D0D">Alpine Wool Coat (M) · Drift Scarf  —  $351</text>
+
+    <!-- Clean Rounded Editorial Footer Preview -->
+    <rect x="22" y="192" width="320" height="178" rx="26" fill="#EFEFEC" stroke="#0D0D0D" stroke-opacity="0.08" stroke-width="1.5"/>
+    <text x="150" y="226" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#0D0D0D">Track Your Order</text>
+    <circle cx="242" cy="222" r="7" fill="#E5482E"/>
+    <text x="150" y="248" font-family="Fredoka, system-ui, sans-serif" font-size="11.5" font-weight="600" fill="#0D0D0D">Customer Care</text>
+    <circle cx="232" cy="244" r="7" fill="#0D0D0D"/>
+
+    <clipPath id="footerWordClip">
+      <rect x="22" y="192" width="320" height="178" rx="26"/>
+    </clipPath>
+    <text x="182" y="384" text-anchor="middle" clip-path="url(#footerWordClip)" font-family="Fredoka, system-ui, sans-serif" font-size="106" font-weight="700" fill="#0D0D0D" letter-spacing="-4">hearth</text>
+
+    <!-- Minimal Footer Copyright -->
+    <text x="26" y="394" font-family="Nunito, system-ui, sans-serif" font-size="10.5" fill="#666664">Hearth ©2026</text>
+    <text x="338" y="394" text-anchor="end" font-family="Nunito, system-ui, sans-serif" font-size="10.5" fill="#666664">Shipping &amp; Privacy Policy</text>
+  </g>
+</svg>
