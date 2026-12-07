@@ -269,9 +269,8 @@ export default function App() {
   );
 
   return (
-    <div className="min-h-screen w-full bg-[#E6E6E1]">
-      <div className="w-full max-w-[1440px] mx-auto bg-[#ECECE7] shadow-[0_0_40px_rgba(0,0,0,0.06)]">
-        <StoreHeader
+    <div className="min-h-screen w-full bg-[#ECECE7] overflow-x-hidden">
+      <StoreHeader
           activeCategory={activeCategory}
           onSelectCategory={handleSelectCategory}
           onResetHome={handleResetHome}
@@ -332,7 +331,6 @@ export default function App() {
         </main>
 
         <StoreFooter onOpenUtility={(tab) => setUtilityTab(tab)} />
-      </div>
 
       {/* Interactive Modals & Drawers */}
       <QuickViewModal

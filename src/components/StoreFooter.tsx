@@ -7,7 +7,7 @@ interface StoreFooterProps {
 
 export const StoreFooter: React.FC<StoreFooterProps> = ({ onOpenUtility }) => {
   return (
-    <footer className="bg-white px-4 sm:px-8 lg:px-10 pt-10 sm:pt-14 pb-6 text-[#0D0D0D]">
+    <footer className="w-full bg-white px-5 sm:px-10 lg:px-16 xl:px-20 pt-10 sm:pt-14 pb-6 text-[#0D0D0D]">
       {/* Clean Rounded Light-Grey Editorial Card */}
       <div className="bg-[#EFEFEC] rounded-[32px] sm:rounded-[44px] border border-[#0D0D0D]/8 overflow-hidden pt-10 sm:pt-14">
         {/* Clean Action Links Row */}
