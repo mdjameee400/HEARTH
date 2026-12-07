@@ -331,12 +331,7 @@ export default function App() {
           />
         </main>
 
-        <StoreFooter
-          onSelectCategory={handleSelectCategory}
-          onExploreNewIn={handleExploreNewIn}
-          onOpenUtility={(tab) => setUtilityTab(tab)}
-          onResetHome={handleResetHome}
-        />
+        <StoreFooter onOpenUtility={(tab) => setUtilityTab(tab)} />
       </div>
 
       {/* Interactive Modals & Drawers */}

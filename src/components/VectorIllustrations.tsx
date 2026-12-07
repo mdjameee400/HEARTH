@@ -16,179 +16,187 @@ export const HeroVectorModel: React.FC<{ className?: string }> = ({ className = 
       className={`h-full w-auto select-none ${className}`}
       aria-label="Cartoon vector winter model striding in structured overcoat, wide-leg trousers, and knit beanie"
     >
-      {/* Crisp cartoon studio floor shadow */}
-      <ellipse cx="222" cy="594" rx="146" ry="12" fill="#0D0D0D" opacity="0.14" />
+      {/* Soft grounded studio shadow ellipse */}
+      <ellipse cx="220" cy="593" rx="140" ry="11" fill="#0D0D0D" opacity="0.13" />
 
-      {/* Back Striding Trouser Leg + Sneaker */}
+      {/* Back Striding Trouser Leg + Natural Tilted Court Sneaker */}
       <g>
         <path
-          d="M180 368l-60 152 44 16 62-146z"
-          fill="#171715"
+          d="M184 364 C166 420, 146 472, 124 518 L168 534 C188 486, 206 432, 224 374 Z"
+          fill="#161614"
           stroke="#0D0D0D"
-          strokeWidth="3.6"
+          strokeWidth="3.5"
           strokeLinejoin="round"
         />
-        {/* Back leg crease highlight & cuff */}
-        <path d="M168 424l-26 68" stroke="#ECECE7" strokeWidth="2" strokeLinecap="round" opacity="0.24" />
-        <path d="M119 514l44 16" stroke="#0D0D0D" strokeWidth="3.2" />
-        {/* Back Sneaker */}
+        <path d="M168 424 L142 496" stroke="#ECECE7" strokeWidth="1.8" strokeLinecap="round" opacity="0.22" />
+        {/* Back Sneaker — Sleek low-top tilted naturally off heel */}
         <path
-          d="M116 516l38 14-8 32c-12 22-30 22-41 12-8-8-3-26 11-58z"
-          fill="#A8A8A1"
-          stroke="#0D0D0D"
-          strokeWidth="3.4"
-          strokeLinejoin="round"
-        />
-        <path
-          d="M115 538c14 4 22 10 28 16l-6 10c-12 16-24 14-31 6z"
-          fill="#7D7D77"
-          stroke="#0D0D0D"
-          strokeWidth="2.4"
-          strokeLinejoin="round"
-        />
-        <path
-          d="M101 564c12 12 29 12 41-6l6 8c-12 21-33 23-49 8z"
-          fill="#F5F5F3"
+          d="M126 516 C112 528, 102 544, 100 558 C100 568, 114 574, 130 568 C142 563, 152 548, 160 530 C150 524, 138 518, 126 516 Z"
+          fill="#B6B6AF"
           stroke="#0D0D0D"
           strokeWidth="3.2"
           strokeLinejoin="round"
         />
-        <path d="M126 531l12 5M122 541l12 5" stroke="#0D0D0D" strokeWidth="2.2" strokeLinecap="round" />
-      </g>
-
-      {/* Front Striding Trouser Leg + Sneaker */}
-      <g>
+        {/* Clean curved sole matching shoe tilt */}
         <path
-          d="M220 360l64 192h-52l-48-174z"
-          fill="#0F0F0D"
-          stroke="#0D0D0D"
-          strokeWidth="3.6"
-          strokeLinejoin="round"
-        />
-        {/* Tailored pleat & knee fold */}
-        <path d="M236 404l32 134" stroke="#ECECE7" strokeWidth="2.2" strokeLinecap="round" opacity="0.28" />
-        <path d="M214 446l18 4" stroke="#ECECE7" strokeWidth="2" strokeLinecap="round" opacity="0.2" />
-        {/* Front Sneaker */}
-        <path
-          d="M230 550h46c27 0 43 11 43 25v11h-94v-36z"
-          fill="#B9B9B2"
-          stroke="#0D0D0D"
-          strokeWidth="3.4"
-          strokeLinejoin="round"
-        />
-        {/* Sneaker side stripe & toe cap */}
-        <path d="M242 566h34l18 10" stroke="#0D0D0D" strokeWidth="2.4" strokeLinecap="round" fill="none" />
-        <path d="M294 560c14 2 24 8 24 16h-28v-16z" fill="#DFDFD8" stroke="#0D0D0D" strokeWidth="2.4" />
-        <rect
-          x="224"
-          y="578"
-          width="98"
-          height="11"
-          rx="4"
+          d="M98 558 C98 574, 116 582, 136 572 C146 566, 156 552, 164 536 L157 531 C149 547, 140 559, 130 564 C115 571, 104 567, 103 557 Z"
           fill="#F5F5F3"
-          stroke="#0D0D0D"
-          strokeWidth="3.2"
-        />
-        <path d="M276 554l8 11M285 558l6 9" stroke="#0D0D0D" strokeWidth="2.2" strokeLinecap="round" />
-      </g>
-
-      {/* Flowing Brushed Wool Overcoat — Layered Tailoring */}
-      <g>
-        {/* Inside Back Coat Flap */}
-        <path
-          d="M178 144l-70 302 68 15 30-118z"
-          fill="#242422"
-          stroke="#0D0D0D"
-          strokeWidth="3.6"
-          strokeLinejoin="round"
-        />
-        <path d="M126 420l44 10" stroke="#ECECE7" strokeWidth="1.8" opacity="0.3" />
-
-        {/* Main Coat Panel */}
-        <path
-          d="M198 122c24-4 49 8 58 32l12 190-18 114-108-12 38-308c4-10 10-14 18-16z"
-          fill="#4E4E49"
-          stroke="#0D0D0D"
-          strokeWidth="3.6"
-          strokeLinejoin="round"
-        />
-        {/* Right-edge highlight plane on coat front */}
-        <path
-          d="M248 150c6 26 11 104 12 190l-16 112-18-2 22-300z"
-          fill="#62625C"
-        />
-        {/* Crisp tailoring seams & fabric folds */}
-        <path
-          d="M192 224l-26 202M226 254l-8 182"
-          stroke="#0D0D0D"
-          strokeWidth="2.4"
-          strokeLinecap="round"
-          opacity="0.45"
-        />
-        {/* Notched Coat Lapel & Storm Collar */}
-        <path
-          d="M198 114l36-11 20 29-33 25z"
-          fill="#63635D"
-          stroke="#0D0D0D"
-          strokeWidth="3.4"
-          strokeLinejoin="round"
-        />
-        <path d="M236 138l18 40-18 12-8-38z" fill="#3B3B37" stroke="#0D0D0D" strokeWidth="3" strokeLinejoin="round" />
-
-        {/* Coat Sleeve & Cuff Tab */}
-        <path
-          d="M214 146c20 6 26 30 18 78l-16 66c-4 10-20 8-23-4l-14-74c-4-34 12-72 35-66z"
-          fill="#5E5E58"
-          stroke="#0D0D0D"
-          strokeWidth="3.6"
-          strokeLinejoin="round"
-        />
-        <path d="M196 270l24 6" stroke="#0D0D0D" strokeWidth="2.6" strokeLinecap="round" />
-        {/* Pocket Flap & Welt */}
-        <path
-          d="M178 282l36 8-4 15-35-8z"
-          fill="#3C3C38"
           stroke="#0D0D0D"
           strokeWidth="3"
           strokeLinejoin="round"
         />
-        {/* Double-breasted Coat Buttons */}
-        <circle cx="252" cy="206" r="4.5" fill="#ECECE7" stroke="#0D0D0D" strokeWidth="2.2" />
-        <circle cx="254" cy="238" r="4.5" fill="#ECECE7" stroke="#0D0D0D" strokeWidth="2.2" />
-        <circle cx="255" cy="270" r="4.5" fill="#ECECE7" stroke="#0D0D0D" strokeWidth="2.2" />
+        {/* Crisp ankle collar & subtle laces */}
+        <path d="M122 524 L148 534" stroke="#0D0D0D" strokeWidth="2.2" strokeLinecap="round" />
+        <path d="M116 538 L124 542 M112 546 L120 550" stroke="#0D0D0D" strokeWidth="2" strokeLinecap="round" />
+      </g>
+
+      {/* Front Striding Trouser Leg + Natural Grounded Court Sneaker */}
+      <g>
+        <path
+          d="M216 356 C234 422, 248 492, 256 556 L206 556 C198 494, 184 428, 174 366 Z"
+          fill="#0F0F0D"
+          stroke="#0D0D0D"
+          strokeWidth="3.5"
+          strokeLinejoin="round"
+        />
+        <path d="M216 408 L234 534" stroke="#ECECE7" strokeWidth="1.9" strokeLinecap="round" opacity="0.26" />
+        {/* Trouser hem cuff resting naturally on sneaker tongue */}
+        <path d="M204 552 C222 556, 240 556, 258 552" stroke="#0D0D0D" strokeWidth="3.2" strokeLinecap="round" />
+
+        {/* Front Sneaker — Sleek low-top leather court silhouette */}
+        <path
+          d="M206 553 L248 552 C258 560, 278 564, 294 566 C306 568, 310 574, 308 580 L204 580 C202 570, 203 560, 206 553 Z"
+          fill="#C2C2BB"
+          stroke="#0D0D0D"
+          strokeWidth="3.2"
+          strokeLinejoin="round"
+        />
+        {/* Clean flat cushioned outsole */}
+        <path
+          d="M202 579 L309 579 C311 584, 307 588, 300 588 L206 588 C201 588, 200 583, 202 579 Z"
+          fill="#F5F5F3"
+          stroke="#0D0D0D"
+          strokeWidth="3"
+          strokeLinejoin="round"
+        />
+        {/* Heel tab, quarter panel seam & lace ticks */}
+        <path d="M216 556 C222 566, 232 572, 248 572 L274 572" stroke="#0D0D0D" strokeWidth="2" strokeLinecap="round" fill="none" />
+        <path d="M256 557 L262 563 M266 560 L272 565" stroke="#0D0D0D" strokeWidth="2.1" strokeLinecap="round" />
+      </g>
+
+      {/* Flowing Brushed Wool Overcoat — Smooth Organic Tailoring */}
+      <g>
+        {/* Inside Back Coat Flap swinging dynamically behind */}
+        <path
+          d="M178 140 L102 442 C126 452, 152 456, 174 456 L202 336 Z"
+          fill="#242422"
+          stroke="#0D0D0D"
+          strokeWidth="3.5"
+          strokeLinejoin="round"
+        />
+
+        {/* Main Coat Body */}
+        <path
+          d="M198 118 C224 114, 248 128, 258 156 C266 226, 266 320, 254 452 C214 456, 172 452, 144 440 L182 134 C186 124, 191 120, 198 118 Z"
+          fill="#4E4E49"
+          stroke="#0D0D0D"
+          strokeWidth="3.5"
+          strokeLinejoin="round"
+        />
+        {/* Right-edge studio highlight */}
+        <path
+          d="M247 154 C256 226, 256 322, 246 446 L230 446 C238 326, 240 232, 234 156 Z"
+          fill="#61615B"
+        />
+        {/* Tailored coat seams */}
+        <path
+          d="M188 240 L166 426 M228 240 L220 434"
+          stroke="#0D0D0D"
+          strokeWidth="2.2"
+          strokeLinecap="round"
+          opacity="0.4"
+        />
+
+        {/* Tall Storm Collar & Notched Lapel */}
+        <path
+          d="M198 112 L234 102 L252 130 L222 154 Z"
+          fill="#62625C"
+          stroke="#0D0D0D"
+          strokeWidth="3.3"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M236 136 L256 174 L236 188 L226 150 Z"
+          fill="#3B3B37"
+          stroke="#0D0D0D"
+          strokeWidth="3"
+          strokeLinejoin="round"
+        />
+
+        {/* Clean Coat Buttons */}
+        <circle cx="251" cy="208" r="4" fill="#ECECE7" stroke="#0D0D0D" strokeWidth="2.1" />
+        <circle cx="253" cy="242" r="4" fill="#ECECE7" stroke="#0D0D0D" strokeWidth="2.1" />
+        <circle cx="254" cy="276" r="4" fill="#ECECE7" stroke="#0D0D0D" strokeWidth="2.1" />
+
+        {/* Sleek Angled Welt Pocket Opening */}
+        <path
+          d="M196 296 L228 286"
+          stroke="#0D0D0D"
+          strokeWidth="3.4"
+          strokeLinecap="round"
+        />
+
+        {/* Organic Shoulder-to-Sleeve Drape with Natural Hand Sliding Into Pocket */}
+        <path
+          d="M204 140 C222 142, 230 162, 224 202 C219 234, 214 260, 210 282 L182 276 C182 246, 184 208, 188 174 C190 152, 195 140, 204 140 Z"
+          fill="#5C5C56"
+          stroke="#0D0D0D"
+          strokeWidth="3.4"
+          strokeLinejoin="round"
+        />
+        {/* Natural sleeve cuff line */}
+        <path d="M184 268 L210 274" stroke="#0D0D0D" strokeWidth="2.4" strokeLinecap="round" />
+        {/* Subtle Hand/Fingers sliding into welt pocket */}
+        <path
+          d="M188 278 C189 292, 202 296, 212 290 L214 282 Z"
+          fill="#E5E5DF"
+          stroke="#0D0D0D"
+          strokeWidth="2.8"
+          strokeLinejoin="round"
+        />
       </g>
 
       {/* Side-Profile Cartoon Head & Knit Cap */}
       <g>
         <path
-          d="M216 96h24l5 26-31 5z"
+          d="M216 94 H240 L245 120 L214 125 Z"
           fill="#E5E5DF"
           stroke="#0D0D0D"
-          strokeWidth="3.4"
+          strokeWidth="3.3"
           strokeLinejoin="round"
         />
         <path
-          d="M225 48c20 0 34 12 36 30l7 14c2 4-2 8-7 8l2 10c-2 8-10 12-22 12-16 0-28-12-28-34 0-24 10-40 12-40z"
+          d="M225 46 C245 46, 259 58, 261 76 L268 90 C270 94, 266 98, 261 98 L263 108 C261 116, 253 120, 241 120 C225 120, 213 108, 213 86 C213 62, 223 46, 225 46 Z"
           fill="#F2F2EC"
           stroke="#0D0D0D"
-          strokeWidth="3.4"
+          strokeWidth="3.3"
           strokeLinejoin="round"
         />
-        <path d="M246 76c4-2 8-1 10 2" stroke="#0D0D0D" strokeWidth="2.6" strokeLinecap="round" fill="none" />
-        <circle cx="251" cy="83" r="2.6" fill="#0D0D0D" />
-        <path d="M224 78c-6 0-8 14 0 16" stroke="#0D0D0D" strokeWidth="2.6" strokeLinecap="round" fill="#E5E5DF" />
-        <path d="M204 74c2 16 10 28 18 30l-4-24z" fill="#0D0D0D" />
+        <path d="M246 74 C250 72, 254 73, 256 76" stroke="#0D0D0D" strokeWidth="2.5" strokeLinecap="round" fill="none" />
+        <circle cx="251" cy="81" r="2.5" fill="#0D0D0D" />
+        <path d="M224 76 C218 76, 216 90, 224 92" stroke="#0D0D0D" strokeWidth="2.5" strokeLinecap="round" fill="#E5E5DF" />
+        <path d="M204 72 C206 88, 214 100, 222 102 L218 78 Z" fill="#0D0D0D" />
         {/* Ribbed Cap Crown + Visor */}
         <path
-          d="M200 68c-4-28 16-44 40-40 18 3 26 16 26 30l-66 10z"
+          d="M200 66 C196 38, 216 22, 240 26 C258 29, 266 42, 266 56 L200 66 Z"
           fill="#1A1A18"
           stroke="#0D0D0D"
-          strokeWidth="3.4"
+          strokeWidth="3.3"
           strokeLinejoin="round"
         />
-        <path d="M220 35l4 28M238 32l4 27M253 38l4 21" stroke="#ECECE7" strokeWidth="1.6" opacity="0.25" />
+        <path d="M220 33 L224 61 M238 30 L242 57 M253 36 L257 57" stroke="#ECECE7" strokeWidth="1.6" opacity="0.25" />
         <path
-          d="M202 66l64-10c12 0 18 8 10 12l-70 10z"
+          d="M202 64 L266 54 C278 54, 284 62, 276 66 L206 76 Z"
           fill="#0D0D0D"
           stroke="#0D0D0D"
           strokeWidth="3"
