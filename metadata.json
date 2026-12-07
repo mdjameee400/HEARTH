@@ -1,0 +1,6 @@
+{
+  "name": "Hearth & Hollow Winter",
+  "description": "Monochrome editorial winter outerwear, heavyweight merino knitwear, tailored bottoms, and cold-weather accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
