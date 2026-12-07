@@ -51,32 +51,9 @@ export const Preloader: React.FC = () => {
       }`}
     >
       <div className="flex flex-col items-center">
-        {/* Vector Orbit Stitch + Hearth Logo Emblem */}
-        <div className="relative w-28 h-28 flex items-center justify-center">
-          <svg
-            viewBox="0 0 112 112"
-            className="absolute inset-0 w-full h-full hearth-spin-slow"
-            aria-hidden="true"
-          >
-            {/* Dashed winter wool stitch orbit */}
-            <circle
-              cx="56"
-              cy="56"
-              r="50"
-              fill="none"
-              stroke="#0D0D0D"
-              strokeWidth="2"
-              strokeDasharray="10 8"
-              strokeLinecap="round"
-              opacity="0.22"
-            />
-            {/* Minimal vector directional accent */}
-            <circle cx="56" cy="6" r="3" fill="#0D0D0D" />
-          </svg>
-
-          <div className="hearth-float-emblem">
-            <HearthLogoMark className="w-16 h-16 shadow-[0_10px_24px_rgba(13,13,13,0.12)]" />
-          </div>
+        {/* Clean Hearth Vector Logo Emblem */}
+        <div className="hearth-float-emblem">
+          <HearthLogoMark className="w-16 h-16 shadow-[0_10px_24px_rgba(13,13,13,0.12)]" />
         </div>
 
         {/* Clean Vector Wordmark */}

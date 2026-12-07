@@ -51,15 +51,6 @@
   }
 }
 
-@keyframes hearthSpinSlow {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 @keyframes hearthFlame {
   0%, 100% {
     transform: scale(1);
@@ -84,10 +75,6 @@
   animation: hearthFloat 2.4s ease-in-out infinite;
 }
 
-.hearth-spin-slow {
-  animation: hearthSpinSlow 9s linear infinite;
-}
-
 .hearth-flame-pulse {
   transform-origin: 32px 42px;
   animation: hearthFlame 1.6s ease-in-out infinite;
@@ -100,7 +87,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hearth-float-emblem,
-  .hearth-spin-slow,
   .hearth-flame-pulse,
   .hearth-progress-fill {
     animation: none;
