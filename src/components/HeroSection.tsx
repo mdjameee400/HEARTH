@@ -12,12 +12,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onShopNow, onExploreNe
       aria-label="Winter collection hero"
       className="relative w-full h-[540px] sm:h-[640px] lg:h-[750px] overflow-hidden bg-[radial-gradient(circle_at_50%_46%,#F3F3EE_0%,#ECECE7_62%,#E0E0DA_100%)]"
     >
-      {/* Top-Left Kicker */}
-      <div className="absolute left-5 sm:left-10 lg:left-16 top-7 sm:top-10 lg:top-11 z-10 font-display text-[12px] sm:text-[13px] font-semibold tracking-[0.24em] leading-[1.85] text-[#0D0D0D]">
+      {/* Top-Left Vector Editorial Kicker */}
+      <div className="absolute left-5 sm:left-10 lg:left-16 top-7 sm:top-10 lg:top-11 z-10 font-display vector-title-shadow text-[13px] sm:text-[14px] font-bold tracking-[0.2em] leading-[1.75] text-[#0D0D0D]">
         <div>WINTER</div>
         <div>THAT HOLDS</div>
         <div>YOU.</div>
-        <div className="w-8 border-b-2 border-[#0D0D0D] mt-2" />
+        <div className="w-9 h-[3px] bg-[#0D0D0D] mt-2" />
       </div>
 
       {/* Oversized Cartoon Vector Wordmark Layered Cleanly Behind Hero Model */}
@@ -45,18 +45,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onShopNow, onExploreNe
         <button
           type="button"
           onClick={onExploreNewIn}
-          className="font-display text-[12px] font-semibold tracking-[0.1em] text-[#0D0D0D] border-b-2 border-[#0D0D0D] pb-1 hover:opacity-65 transition-opacity"
+          className="font-display text-[12px] font-bold tracking-[0.1em] text-[#0D0D0D] border-b-2 border-[#0D0D0D] pb-1 hover:opacity-65 transition-opacity"
         >
           EXPLORE NEW IN
         </button>
       </div>
 
       {/* Bottom-Right Seasonal Kicker */}
-      <div className="hidden sm:block absolute right-6 sm:right-10 lg:right-16 bottom-9 lg:bottom-14 z-10 font-display text-[11px] font-semibold tracking-[0.26em] leading-[2] text-[#0D0D0D]">
+      <div className="hidden sm:block absolute right-6 sm:right-10 lg:right-16 bottom-9 lg:bottom-14 z-10 font-display vector-title-shadow text-[12px] font-bold tracking-[0.22em] leading-[1.9] text-[#0D0D0D]">
         <div>NEW</div>
         <div>COLLECTION</div>
         <div>2026</div>
-        <div className="w-8 border-b-2 border-[#0D0D0D] mt-2" />
+        <div className="w-9 h-[3px] bg-[#0D0D0D] mt-2" />
       </div>
     </section>
   );

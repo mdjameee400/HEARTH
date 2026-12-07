@@ -333,6 +333,7 @@ export default function App() {
 
         <StoreFooter
           onSelectCategory={handleSelectCategory}
+          onExploreNewIn={handleExploreNewIn}
           onOpenUtility={(tab) => setUtilityTab(tab)}
           onResetHome={handleResetHome}
         />
