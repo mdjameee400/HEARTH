@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/assets/hero.svg" alt="Hearth & Hollow Winter — monochrome cartoon-vector fashion storefront" width="100%" />
+<img src="docs/assets/hero.svg" alt="Hearth and Hollow Winter monochrome cartoon-vector fashion storefront" width="100%" />
 
-**Winter that holds you. Crisp cartoon-vector craft meets architectural monochrome retail.**
+**Winter that holds you. Crisp cartoon-vector craft meets full-bleed monochrome retail.**
 
 ![Status](https://img.shields.io/badge/status-interactive%20storefront-0d0d0d)
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white)
@@ -15,7 +15,7 @@
 
 </div>
 
-> **Storefront notice.** Hearth &amp; Hollow Winter is a client-side interactive apparel storefront and lookbook built with React 19, Vite, and Tailwind CSS v4. There is no external backend or payment gateway—cart state, wishlists, member sessions, and sample order tracking (`HH-2026-841`) persist locally in browser `localStorage`. All artwork across the hero, banners, category strips, and product cards is rendered using crisp monochrome SVG cartoon-vector illustrations. The only external network request is loading `Fredoka` and `Nunito` fonts from Google Fonts.
+> **Storefront notice.** Hearth &amp; Hollow Winter is a client-side interactive apparel storefront and lookbook built with React 19, Vite, and Tailwind CSS v4. There is no external backend or payment gateway—cart state, wishlists, member sessions, and sample order tracking (`HH-2026-841`) persist locally in browser `localStorage`. All artwork across the hero, banners, category strips, and product cards is rendered with monochrome SVG cartoon-vector illustrations.
 
 ---
 
@@ -23,7 +23,7 @@
 
 | Surface | What you will see |
 | --- | --- |
-| **Full-bleed top bar &amp; sticky navbar** | Edge-to-edge `$250` free shipment &amp; order-tracking headline bar above a scroll-sticky navigation bar (`OUTERWEAR`, `KNITWEAR`, `BOTTOMS`, `ACCESSORIES`), custom cartoon-vector mobile/tablet hamburger drawer, live slide-down search, login, wishlist, and `CART (N)` badge. |
+| **Full-bleed top bar &amp; sticky navbar** | Edge-to-edge `$250` free shipment bar (`TRACK ORDER` and `HELP`) above a scroll-sticky navigation bar (`OUTERWEAR`, `KNITWEAR`, `BOTTOMS`, `ACCESSORIES`), custom cartoon-vector mobile/tablet hamburger drawer, live slide-down search, login, wishlist, and `CART (N)` badge. |
 | **Monochrome hero canvas** | Monumental `HEARTH` vector lettering layered cleanly behind a full-body striding cartoon-vector model in a brushed wool overcoat, framed by `WINTER THAT HOLDS YOU.` and `NEW COLLECTION 2026`. |
 | **Department strip &amp; Warm Vibes** | High-contrast `#0D0D0D` 3-column winter department showcase and `#C9C9C7` **WARM VIBES** banner with bespoke cartoon-vector character art. |
 | **Catalog, Quick-View &amp; Bag** | Clean edge-to-edge 4-column `BEST OF HEARTH` showcase expanding to all 8 winter pieces, product quick-view with size selection, wishlist hearts, `$250` free-delivery progress meter, and simulated checkout with instant order confirmation. |
@@ -32,11 +32,11 @@
 
 ## UI mockups &amp; interactive flow
 
-> Animated monochrome vector mockups below render directly from `docs/assets/` using lightweight CSS/SVG keyframes—zero external GIFs or video embeds required.
+> Animated monochrome vector mockups below render directly from `docs/assets/` using standard SVG animations—clean at any screen size with zero external media dependencies.
 
 ### Full-Screen Storefront &amp; Sticky Navigation
 
-<img src="docs/assets/mockup-storefront.svg" alt="Animated Hearth & Hollow Winter full-screen storefront mockup showing the top free delivery bar, sticky navbar, hero model, and dark department strip" width="100%" />
+<img src="docs/assets/mockup-storefront.svg" alt="Animated Hearth and Hollow Winter full-screen storefront mockup showing the top free delivery bar, sticky navbar, hero model, and dark department strip" width="100%" />
 
 ### Interactive Quick-View, Express Bag &amp; Order Tracking
 
@@ -46,14 +46,14 @@
 
 ## Overview
 
-Hearth &amp; Hollow Winter translates an architectural monochrome retail layout into an expressive **cartoon-vector digital flagship**. Rather than relying on heavy raster assets or external CDNs, every garment silhouette, editorial character, and interface chrome element shares cohesive `#0D0D0D` ink strokes, chalk-stone surfaces (`#ECECE7`, `#F5F5F3`, `#E8E7E2`, `#C9C9C7`), and bold rounded `Fredoka` / `Nunito` vector typography.
+Hearth &amp; Hollow Winter translates an architectural monochrome retail layout into an expressive **cartoon-vector digital flagship**. Rather than relying on heavy raster files or boxed page containers, every section stretches edge-to-edge across the viewport with unified `#0D0D0D` ink strokes, chalk-stone surfaces (`#ECECE7`, `#F5F5F3`, `#E8E7E2`, `#C9C9C7`), and rounded `Fredoka` / `Nunito` vector typography.
 
 | Section | Role in the storefront |
 | --- | --- |
-| **Top shipping bar &amp; sticky header** | Displays the `$250` free delivery threshold, utility dialogs (`DOWNLOAD APP`, `TRACK ORDER`, `HELP`), category filters, live search, login, wishlist, and bag access across all viewports. |
-| **Hero showcase** | Anchors the page with layered `HEARTH` display typography, full-body striding winter coat illustration, and primary `SHOP NOW` / `EXPLORE NEW IN` routes. |
+| **Top shipping bar &amp; sticky header** | Displays the `$250` free delivery threshold, `TRACK ORDER` and `HELP` dialogs, department links, live search, login, wishlist, and bag access across all viewports. |
+| **Hero showcase** | Anchors the viewport with layered `HEARTH` display typography, full-body striding winter coat illustration, and primary `SHOP NOW` / `EXPLORE NEW IN` actions. |
 | **Dark department strip** | Highlights `OUTERWEAR`, `KNITWEAR`, and `ACCESSORIES` with framed vector portraits that jump straight to filtered department views. |
-| **Warm Vibes &amp; Trust bar** | Combines the seasonal winter lookbook edit with four clear service guarantees (`FAST DELIVERY`, `EASY RETURNS`, `QUALITY ASSURED`, `SECURE PAYMENT`). |
+| **Warm Vibes &amp; Trust bar** | Combines the seasonal winter lookbook edit with four service guarantees (`FAST DELIVERY`, `EASY RETURNS`, `QUALITY ASSURED`, `SECURE PAYMENT`). |
 | **Featured catalog &amp; overlays** | Powers browsing, filtering, quick-view sizing, wishlist management, bag quantity steppers, checkout receipts, and live order status lookup. |
 | **Architectural footer** | Clean white-framed rounded `#EFEFEC` surface featuring `Track Your Order` and `Customer Care` links above a centered, bottom-cropped `hearth` wordmark. |
 
@@ -104,7 +104,7 @@ Open <http://localhost:3000>. By default, the storefront opens on the four `BEST
 | `npm run build` | Build production bundle into `dist/` |
 | `npm run preview` | Preview the built production bundle locally |
 | `npm run lint` | Run TypeScript static typecheck (`tsc --noEmit`) |
-| `npm run clean` | Remove `dist/` and `server.js` build artifacts |
+| `npm run clean` | Remove `dist/` build artifacts |
 
 ---
 
@@ -123,7 +123,7 @@ flowchart LR
 
 - **Unified React state container (`src/App.tsx`)** manages active category filters, search query filtering, quick-view selection, drawer/modal visibility, cart quantity mutations, order placement, and toast notifications.
 - **Persistent client storage** syncs cart items, wishlist IDs, order history, and signed-in member name automatically to `localStorage` under versioned keys (`hearth_winter_*_v1`).
-- **Pure SVG artwork module (`src/components/VectorIllustrations.tsx`)** centralizes `HeroVectorModel`, `WarmVibesVectorBanner`, and `ProductVectorArt` so the hero, department strip, product grid, search results, quick-view modal, wishlist drawer, and cart thumbnails always render consistent artwork with zero network overhead.
+- **Pure SVG artwork module (`src/components/VectorIllustrations.tsx`)** centralizes `HeroVectorModel`, `WarmVibesVectorBanner`, and `ProductVectorArt` so the hero, department strip, product grid, search results, quick-view modal, wishlist drawer, and cart thumbnails always render consistent vector artwork.
 
 ---
 
@@ -145,10 +145,10 @@ flowchart LR
 | --- | --- |
 | **Framework** | React `19.0.1`, Vite `8.3.0` (`@vitejs/plugin-react`) |
 | **Language** | TypeScript `7.0.2` (`tsc --noEmit`) |
-| **Styling & Theme** | Tailwind CSS v4 (`@tailwindcss/vite`), custom monochrome studio palette (`#ECECE7`, `#0D0D0D`, `#C9C9C7`, `#E5E5E5`, `#F5F5F3`) |
-| **Typography** | `Fredoka` (display wordmarks, kickers, headings, buttons) &amp; `Nunito` (body copy, metadata) via Google Fonts |
-| **Icons & Artwork** | Custom multi-layer monochrome SVG illustrations + `lucide-react` vectors |
-| **Bundler Alignment** | `esbuild@^0.28.0` aligned with `vite@8` and `tsx@4` for clean `npm install` resolution on Vercel |
+| **Styling &amp; Theme** | Tailwind CSS v4 (`@tailwindcss/vite`), monochrome palette (`#ECECE7`, `#0D0D0D`, `#C9C9C7`, `#E5E5E5`, `#F5F5F3`) |
+| **Typography** | `Fredoka` (display wordmarks, kickers, headings, buttons) &amp; `Nunito` (body copy, metadata) |
+| **Icons &amp; Artwork** | Custom multi-layer monochrome SVG illustrations + `lucide-react` vectors |
+| **Bundler Alignment** | `esbuild@^0.28.0` aligned with `vite@8` for clean `npm install` resolution on Vercel |
 
 ---
 
@@ -157,24 +157,27 @@ flowchart LR
 ```text
 .
 ├── README.md
-├── index.html                        Document metadata & Fredoka / Nunito font links
-├── metadata.json                     App title & capability configuration
+├── .env.example                      Optional local environment variables
+├── index.html                        Document metadata & Fredoka / Nunito font imports
 ├── package.json                      Scripts & React 19 / Vite 8 / Tailwind v4 dependencies
 ├── tsconfig.json                     TypeScript compiler settings
 ├── vite.config.ts                    Vite + Tailwind v4 configuration
+├── public/
+│   └── favicon.svg                   Monochrome Hearth vector monogram browser icon
 ├── docs/
 │   └── assets/
-│       ├── hero.svg                        Animated monochrome vector banner for repository README
+│       ├── hero.svg                        Animated monochrome vector banner for README
 │       ├── mockup-storefront.svg           Animated full-screen browser storefront & hero UI mockup
 │       └── mockup-interactive-flow.svg     Animated 3-panel quick-view, bag meter & footer UI mockup
 └── src/
-    ├── index.css                     Tailwind v4 import, @theme font tokens & vector shadow helpers
+    ├── index.css                     Tailwind v4 import, @theme font tokens & vector/preloader animations
     ├── main.tsx                      React root mount
     ├── App.tsx                       Storefront state, filtering, localStorage sync & toast feedback
     ├── data/
     │   └── catalog.ts                Product catalog (8 items), category strip, trust badges & seed order
     └── components/
-        ├── StoreHeader.tsx           Announcement bar, sticky 3-column navbar, vector hamburger & search
+        ├── Preloader.tsx             Clean-surface monochrome vector preloader with Hearth emblem
+        ├── StoreHeader.tsx           Top shipping bar, sticky 3-column navbar, vector hamburger & search
         ├── HeroSection.tsx           Layered HEARTH wordmark, striding vector model & primary CTAs
         ├── EditorialSections.tsx     Dark 3-column department strip, Warm Vibes banner & trust bar
         ├── ProductGrid.tsx           Best of Hearth 4-column grid, department tabs & wishlist hearts
@@ -189,7 +192,7 @@ flowchart LR
 
 1. Push the repository to GitHub and import it in Vercel (framework preset: **Vite**).
 2. Vercel runs `npm install` and `npm run build` automatically, outputting static assets into `dist/`.
-3. Root `esbuild@^0.28.0` matches the `vite@8.4.1` optional peer requirement (`^0.27.0 || ^0.28.0`), ensuring clean `ERESOLVE` dependency resolution without `--legacy-peer-deps`.
+3. Root `esbuild@^0.28.0` matches the `vite@8.4.1` optional peer requirement (`^0.27.0 || ^0.28.0`), ensuring clean dependency resolution without `--legacy-peer-deps`.
 
 ---
 

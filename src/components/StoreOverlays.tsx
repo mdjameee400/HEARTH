@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Check, Heart, Minus, Plus, ShoppingBag, Smartphone, Trash2, Truck, X } from 'lucide-react';
+import { Check, Heart, Minus, Plus, ShoppingBag, Trash2, Truck, X } from 'lucide-react';
 import {
   CartItem,
   FREE_DELIVERY_THRESHOLD,
@@ -539,7 +539,7 @@ export const WishlistDrawer: React.FC<WishlistDrawerProps> = ({
 };
 
 interface UtilityModalProps {
-  tab: 'track' | 'help' | 'app' | 'login' | null;
+  tab: 'track' | 'help' | 'login' | null;
   orders: OrderRecord[];
   loggedInUser: string | null;
   onLogin: (name: string) => void;
@@ -580,7 +580,6 @@ export const UtilityModal: React.FC<UtilityModalProps> = ({
           <h3 className="text-[13px] font-semibold tracking-[0.14em] uppercase">
             {tab === 'track' && 'TRACK YOUR ORDER'}
             {tab === 'help' && 'CUSTOMER CARE & RETURNS'}
-            {tab === 'app' && 'HEARTH COMPANION PASS'}
             {tab === 'login' && (loggedInUser ? 'MEMBER PROFILE' : 'SIGN IN TO HEARTH')}
           </h3>
           <button type="button" onClick={onClose} aria-label="Close dialog" className="p-1 hover:opacity-65">
@@ -638,25 +637,6 @@ export const UtilityModal: React.FC<UtilityModalProps> = ({
               <div className="font-semibold text-[#0D0D0D]">Wool & Merino Care</div>
               <p>Air brushed wool outerwear between wears. Hand wash heavyweight merino knits cold with pH-neutral wool wash and dry flat.</p>
             </div>
-          </div>
-        )}
-
-        {tab === 'app' && (
-          <div className="space-y-4 text-[13px] leading-[1.6]">
-            <div className="flex items-center gap-4 bg-[#ECECE7] p-4">
-              <div className="w-12 h-12 bg-[#0D0D0D] text-[#ECECE7] flex items-center justify-center shrink-0">
-                <Smartphone size={22} strokeWidth={1.5} />
-              </div>
-              <div>
-                <div className="font-semibold text-[#0D0D0D]">Hearth Winter Archive App</div>
-                <div className="text-[12px] text-[#666664]">
-                  Early access to Winter 2026 drops, garment care alerts, and instant bag sync.
-                </div>
-              </div>
-            </div>
-            <p className="text-[#4E4E4B]">
-              Available on iOS and Android. Search <span className="font-semibold text-[#0D0D0D]">Hearth &amp; Hollow</span> in your device store for lookbook previews and instant order tracking.
-            </p>
           </div>
         )}
 

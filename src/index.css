@@ -41,3 +41,68 @@
 .vector-hero-wordmark {
   text-shadow: 6px 6px 0 rgba(13, 13, 13, 0.1);
 }
+
+@keyframes hearthFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes hearthSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hearthFlame {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.85;
+  }
+}
+
+@keyframes hearthProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hearth-float-emblem {
+  animation: hearthFloat 2.4s ease-in-out infinite;
+}
+
+.hearth-spin-slow {
+  animation: hearthSpinSlow 9s linear infinite;
+}
+
+.hearth-flame-pulse {
+  transform-origin: 32px 42px;
+  animation: hearthFlame 1.6s ease-in-out infinite;
+}
+
+.hearth-progress-fill {
+  transform-origin: left center;
+  animation: hearthProgress 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hearth-float-emblem,
+  .hearth-spin-slow,
+  .hearth-flame-pulse,
+  .hearth-progress-fill {
+    animation: none;
+  }
+}

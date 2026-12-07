@@ -17,7 +17,7 @@ interface StoreHeaderProps {
   onQuickView: (product: Product) => void;
   onOpenCart: () => void;
   onOpenWishlist: () => void;
-  onOpenUtility: (tab: 'track' | 'help' | 'app' | 'login') => void;
+  onOpenUtility: (tab: 'track' | 'help' | 'login') => void;
   mobileNavOpen: boolean;
   onToggleMobileNav: () => void;
   loggedInUser: string | null;
@@ -76,14 +76,6 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
       <div className="w-full bg-[#0D0D0D] text-[#ECECE7] h-9 px-5 sm:px-10 lg:px-16 xl:px-20 flex items-center justify-between font-display text-[11px] tracking-[0.08em] font-semibold">
         <span className="truncate">FREE DELIVERY ON ORDERS ABOVE $250</span>
         <div className="hidden sm:flex items-center gap-3 md:gap-4 shrink-0 whitespace-nowrap">
-          <button
-            type="button"
-            onClick={() => onOpenUtility('app')}
-            className="hover:opacity-70 transition-opacity"
-          >
-            DOWNLOAD APP
-          </button>
-          <span className="text-white/30" aria-hidden="true">|</span>
           <button
             type="button"
             onClick={() => onOpenUtility('track')}
@@ -239,8 +231,8 @@ export const StoreHeader: React.FC<StoreHeaderProps> = ({
               <button type="button" onClick={() => onOpenUtility('login')}>
                 {loggedInUser ? `ACCOUNT (${loggedInUser.toUpperCase()})` : 'LOGIN'}
               </button>
+              <button type="button" onClick={() => onOpenUtility('track')}>TRACK ORDER</button>
               <button type="button" onClick={() => onOpenUtility('help')}>HELP</button>
-              <button type="button" onClick={() => onOpenUtility('app')}>DOWNLOAD APP</button>
             </div>
           </div>
         )}

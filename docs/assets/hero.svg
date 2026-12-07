@@ -1,49 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Hearth and Hollow Winter animated monochrome vector banner">
-  <style>
-    .coat-bob {
-      animation: coatBob 3.4s ease-in-out infinite;
-    }
-    .shadow-pulse {
-      animation: shadowPulse 3.4s ease-in-out infinite;
-      transform-origin: 138px 228px;
-    }
-    .bar-slide {
-      animation: barSlide 4s ease-in-out infinite;
-    }
-    .tag-fade {
-      animation: tagFade 3s ease-in-out infinite;
-    }
-    @keyframes coatBob {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-5px); }
-    }
-    @keyframes shadowPulse {
-      0%, 100% { transform: scaleX(1); opacity: 0.14; }
-      50% { transform: scaleX(0.92); opacity: 0.09; }
-    }
-    @keyframes barSlide {
-      0%, 100% { width: 48px; }
-      50% { width: 88px; }
-    }
-    @keyframes tagFade {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.55; }
-    }
-  </style>
-
   <!-- Full-bleed monochrome chalk canvas -->
   <rect width="1200" height="360" rx="24" fill="#ECECE7"/>
   <!-- Top Obsidian Headline Strip -->
   <path d="M0 24 C0 10.7 10.7 0 24 0 H1176 C1189.3 0 1200 10.7 1200 24 V36 H0 Z" fill="#0D0D0D"/>
   <text x="48" y="23" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.6" fill="#ECECE7">FREE DELIVERY ON ORDERS ABOVE $250</text>
-  <text x="1152" y="23" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#ECECE7" class="tag-fade">DOWNLOAD APP  |  TRACK ORDER  |  HELP</text>
+  <text x="1152" y="23" text-anchor="end" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.4" fill="#ECECE7">
+    TRACK ORDER  |  HELP
+    <animate attributeName="opacity" values="1;0.6;1" dur="3.2s" repeatCount="indefinite"/>
+  </text>
 
   <!-- Subtle editorial inner surface -->
   <rect x="24" y="54" width="1152" height="282" rx="18" fill="#F5F5F3" stroke="#0D0D0D" stroke-width="2.5"/>
 
   <!-- Top-left editorial kicker -->
   <text x="58" y="98" font-family="Fredoka, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#0D0D0D">WINTER THAT HOLDS YOU.</text>
-  <rect x="58" y="108" width="48" height="3" fill="#0D0D0D" class="bar-slide"/>
+  <rect x="58" y="108" width="48" height="3" fill="#0D0D0D">
+    <animate attributeName="width" values="48;96;48" dur="3.6s" repeatCount="indefinite"/>
+  </rect>
 
   <!-- Monumental Wordmark -->
   <text x="60" y="252" font-family="Fredoka, system-ui, sans-serif" font-size="148" font-weight="700" letter-spacing="-4" fill="#0D0D0D" opacity="0.11">HEARTH</text>
@@ -56,12 +29,18 @@
   <g transform="translate(866, 68)">
     <rect x="0" y="0" width="276" height="252" rx="16" fill="#E8E7E2" stroke="#0D0D0D" stroke-width="2.5"/>
     <text x="20" y="28" font-family="Fredoka, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#0D0D0D">NEW COLLECTION 2026</text>
-    <circle cx="246" cy="24" r="5" fill="#0D0D0D" class="tag-fade"/>
+    <circle cx="246" cy="24" r="5" fill="#0D0D0D">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
 
-    <ellipse cx="138" cy="226" rx="64" ry="8" fill="#0D0D0D" class="shadow-pulse"/>
+    <ellipse cx="138" cy="226" rx="64" ry="8" fill="#0D0D0D" opacity="0.14">
+      <animate attributeName="rx" values="64;58;64" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.14;0.08;0.14" dur="3.4s" repeatCount="indefinite"/>
+    </ellipse>
 
     <!-- Animated Tailored Wool Coat Vector -->
-    <g class="coat-bob">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -5; 0 0" dur="3.4s" repeatCount="indefinite"/>
       <path d="M96 58 C110 48, 124 44, 138 44 C152 44, 166 48, 180 58 L202 152 L182 158 L176 120 L182 214 L94 214 L100 120 L94 158 L74 152 Z" fill="#3B3B37" stroke="#0D0D0D" stroke-width="3.2" stroke-linejoin="round"/>
       <path d="M138 44 C124 44, 110 48, 96 58 L74 152 L94 158 L100 120 L94 214 L138 214 Z" fill="#282825" opacity="0.5"/>
       <path d="M120 44 L138 78 L114 96 L100 66 Z" fill="#52524D" stroke="#0D0D0D" stroke-width="2.8" stroke-linejoin="round"/>

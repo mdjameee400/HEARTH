@@ -18,6 +18,7 @@ import {
   WishlistDrawer,
 } from './components/StoreOverlays';
 import { StoreFooter } from './components/StoreFooter';
+import { Preloader } from './components/Preloader';
 
 const STORAGE_CART = 'hearth_winter_cart_v1';
 const STORAGE_WISHLIST = 'hearth_winter_wishlist_v1';
@@ -70,7 +71,7 @@ export default function App() {
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
   const [cartOpen, setCartOpen] = useState(false);
   const [wishlistOpen, setWishlistOpen] = useState(false);
-  const [utilityTab, setUtilityTab] = useState<'track' | 'help' | 'app' | 'login' | null>(null);
+  const [utilityTab, setUtilityTab] = useState<'track' | 'help' | 'login' | null>(null);
   const [toastMsg, setToastMsg] = useState<string | null>(null);
 
   useEffect(() => {
@@ -270,6 +271,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen w-full bg-[#ECECE7] overflow-x-hidden">
+      <Preloader />
       <StoreHeader
           activeCategory={activeCategory}
           onSelectCategory={handleSelectCategory}

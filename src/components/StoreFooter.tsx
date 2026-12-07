@@ -2,7 +2,7 @@ import React from 'react';
 import { ArrowUpRight } from 'lucide-react';
 
 interface StoreFooterProps {
-  onOpenUtility: (tab: 'track' | 'help' | 'app' | 'login') => void;
+  onOpenUtility: (tab: 'track' | 'help' | 'login') => void;
 }
 
 export const StoreFooter: React.FC<StoreFooterProps> = ({ onOpenUtility }) => {
